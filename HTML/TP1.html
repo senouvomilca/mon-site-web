@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TP 1 - Présentation</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f6f9;
+        color:#333;
+        line-height:1.6;
+    }
+
+    /* En-tête */
+    .entete{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        background:linear-gradient(135deg,#0056b3,#0084ff);
+        color:white;
+        padding:20px 40px;
+    }
+
+    .entete img{
+        width:90px;
+        height:auto;
+    }
+
+    .texte{
+        text-align:center;
+    }
+
+    .texte h2{
+        margin-bottom:10px;
+    }
+
+    .texte a{
+        color:white;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    .texte a:hover{
+        text-decoration:underline;
+    }
+
+    /* Contenu principal */
+    .container{
+        max-width:1000px;
+        margin:30px auto;
+        padding:20px;
+    }
+
+    section{
+        background:white;
+        margin-bottom:25px;
+        padding:25px;
+        border-radius:15px;
+        box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h2{
+        color:#0056b3;
+        margin-bottom:15px;
+    }
+
+    /* Photo centrée */
+    .photo-container{
+        text-align:center;
+        margin-top:20px;
+    }
+
+    .ma_photo{
+        width:250px;
+        height:250px;
+        border-radius:50%;
+        object-fit:cover;
+        border:5px solid #0056b3;
+        box-shadow:0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    ol{
+        margin-left:25px;
+    }
+
+    #Description{
+        color:#0056b3;
+        text-align:center;
+        margin-bottom:20px;
+    }
+
+    footer{
+        text-align:center;
+        background:#0056b3;
+        color:white;
+        padding:20px;
+        margin-top:20px;
+    }
+
+    @media(max-width:768px){
+        .entete{
+            flex-direction:column;
+            gap:15px;
+        }
+
+        .ma_photo{
+            width:200px;
+            height:200px;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<header class="entete">
+
+    <a href="https://uac.bj">
+        <img src="Logo_uac.jpg.jpg" alt="Logo UAC">
+    </a>
+
+    <div class="texte">
+        <h2>BIENVENUE SUR MON SITE WEB</h2>
+        <a href="#Description">SENOUVO Fifamè Milca</a>
+    </div>
+
+    <a href="https://eneam.uac.bj">
+        <img src="Logo_eneam.jpg.jpg" alt="Logo ENEAM">
+    </a>
+
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>I - Informations Personnelles</h2>
+
+        <p>
+            <strong>Nom :</strong> SENOUVO <br>
+            <strong>Prénom :</strong> Fifamè Milca <br>
+            <strong>Âge :</strong> 18 ans <br>
+            <strong>Profession :</strong> Étudiante en Analyse Informatique et Programmation <br>
+            <strong>Contact :</strong> +229 01 44 87 27 14
+        </p>
+
+        <div class="photo-container">
+            <a href="TP2.html" target="view">
+                <img src="photo.milca.jpg.jpg" alt="Photo de Milca" class="ma_photo">
+            </a>
+        </div>
+    </section>
+
+    <section>
+        <h2>II - Mes Diplômes</h2>
+        <ol>
+            <li>CEP</li>
+            <li>BEPC</li>
+            <li>BAC</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>III - Mes Loisirs</h2>
+        <ol>
+            <li>Recherche</li>
+            <li>Musique</li>
+            <li>Jeux vidéo</li>
+            <li>Programmation</li>
+            <li>Lecture</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2 id="Description">Description</h2>
+
+        <p>
+            Je m'appelle SENOUVO Milca. Je suis étudiante en Analyse Informatique et
+            Programmation à l'ENEAM. Je suis passionnée par la découverte,
+            la programmation et l'apprentissage.
+
+            L'informatique est pour moi bien plus qu'une discipline académique :
+            c'est une véritable passion. Je consacre une grande partie de mon temps
+            libre à des activités enrichissantes.
+
+            J'aime lire des livres sur l'informatique et les sciences afin
+            d'approfondir mes connaissances et d'élargir ma vision du monde.
+
+            Depuis ma découverte de la programmation, j'ai compris que le code est
+            un outil puissant capable de transformer des idées en réalités concrètes.
+            J'apprends chaque jour de nouveaux langages et technologies, notamment
+            HTML, CSS et Python.
+
+            La musique occupe également une place importante dans ma vie.
+            Je m'intéresse aussi au sport, notamment à la course à pied,
+            qui me permet de maintenir un bon équilibre.
+
+            Enfin, j'apprécie les échanges avec mes proches et tout ce qui nourrit
+            ma curiosité intellectuelle.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <h3>Merci d'avoir parcouru mon site 😊</h3>
+</footer>
+
+</body>
+</html>

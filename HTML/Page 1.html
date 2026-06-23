@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Acceuil</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            height:100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradien(135deg,#1e3c72,#2a5298,#6dd5ed);
+            color: white;
+            overflow: hidden;
+        }
+        .WELCOME-container{
+            text-align: center;
+            animation: fadeIn 3s ease-in-out;
+        }
+        h1{
+            font-size: 5rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            text-shadow: 3px 3px 10px rgba (0,0,0,0,4);
+            font-weight: 800;
+        }
+        p{
+            font-size: 1.5rem;
+            margin-top: 15px;
+            opacity: 0.9;
+            font-weight: 300;
+            text-shadow: 1px 1px 5px rgba (0,0,0,0,2);
+        }
+        @keyframes fadeIn{
+            from{
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to{
+                opacity:1;
+                transform: translateY(0);
+               
+            }
+        }
+    </style>
+</head>
+</html>

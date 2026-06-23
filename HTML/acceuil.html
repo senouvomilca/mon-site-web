@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background:linear-gradient(135deg,#0f172a,#1e293b,#2563eb);
+            overflow:hidden;
+            position:relative;
+        }
+
+        /* Effets lumineux */
+        body::before,
+        body::after{
+            content:"";
+            position:absolute;
+            border-radius:50%;
+            filter:blur(80px);
+        }
+
+        body::before{
+            width:300px;
+            height:300px;
+            background:#60a5fa;
+            top:-100px;
+            left:-100px;
+        }
+
+        body::after{
+            width:350px;
+            height:350px;
+            background:#9333ea;
+            bottom:-120px;
+            right:-120px;
+        }
+
+        .welcome-container{
+            text-align:center;
+            padding:50px;
+            width:90%;
+            max-width:700px;
+            background:rgba(255,255,255,0.1);
+            backdrop-filter:blur(15px);
+            border:1px solid rgba(255,255,255,0.2);
+            border-radius:25px;
+            box-shadow:0 8px 30px rgba(0,0,0,0.25);
+            color:white;
+            z-index:1;
+            animation:fadeUp 1s ease;
+        }
+
+        h1{
+            font-size:4.5rem;
+            font-weight:800;
+            letter-spacing:4px;
+            margin-bottom:15px;
+        }
+
+        p{
+            font-size:1.2rem;
+            color:rgba(255,255,255,0.9);
+        }
+
+        @keyframes fadeUp{
+            from{
+                opacity:0;
+                transform:translateY(30px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+        @media(max-width:768px){
+            h1{
+                font-size:3rem;
+            }
+
+            p{
+                font-size:1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="welcome-container">
+        <h1>WELCOME</h1>
+        <p>Découvrez mes projets et réalisations</p>
+    </div>
+
+</body>
+</html>

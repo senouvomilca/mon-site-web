@@ -1,0 +1,77 @@
+/* Fond général */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eef7ff, #d9ecff);
+}
+
+/* Titre */
+h2 {
+    text-align: center;
+    color: #0d47a1;
+    font-size: 24px;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Conteneur menu */
+ul {
+    list-style: none;
+    padding: 20px;
+    margin: auto;
+    max-width: 300px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Espacement */
+li {
+    margin-bottom: 12px;
+}
+
+/* Liens */
+li a {
+    display: block;
+    padding: 14px 18px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    border-radius: 12px;
+    background: #f8f9fa;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Barre colorée à gauche */
+li a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background: #2196f3;
+    transition: width 0.3s ease;
+}
+
+/* Survol */
+li a:hover {
+    background: linear-gradient(135deg, #2196f3, #1565c0);
+    color: white;
+    transform: translateX(8px);
+    box-shadow: 0 6px 15px rgba(33, 150, 243, 0.4);
+}
+
+li a:hover::before {
+    width: 100%;
+    opacity: 0.15;
+}
+
+/* Élément actif */
+li a:active {
+    transform: scale(0.98);
+}

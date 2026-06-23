@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Site Web</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+            background-color:#f4f6f9;
+        }
+
+        .entete{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background-color:#0056b3;
+            padding:20px;
+        }
+
+        .entete img{
+            width:90px;
+            height:auto;
+        }
+
+        .titre{
+            text-align:center;
+            color:white;
+        }
+
+        .titre a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .contenu{
+            width:80%;
+            margin:30px auto;
+        }
+
+        .bloc{
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#0056b3;
+            margin-bottom:15px;
+        }
+
+        .photo{
+            text-align:center;
+            margin-top:20px;
+        }
+
+        .photo img{
+            width:250px;
+            height:250px;
+            border-radius:50%;
+            border:4px solid #0056b3;
+            object-fit:cover;
+        }
+
+        ol{
+            margin-left:25px;
+        }
+
+        footer{
+            text-align:center;
+            background:#0056b3;
+            color:white;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+
+</head>
+<body>
+
+<header class="entete">
+
+    <a href="https://uac.bj">
+        <img src="logo_uac.jpg.jpg" alt="Logo UAC">
+    </a>
+
+    <div class="titre">
+        <h1>BIENVENUE SUR MON SITE WEB</h1>
+        <br>
+        <a href="#description">SENOUVO Fifamè Milca</a>
+    </div>
+
+    <a href="https://eneam.uac.bj">
+        <img src="logo_eneam.jpg.jpg" alt="Logo ENEAM">
+    </a>
+
+</header>
+
+<div class="contenu">
+
+    <div class="bloc">
+        <h2>I - Informations Personnelles</h2>
+
+        <p><strong>Nom :</strong> SENOUVO</p>
+        <p><strong>Prénom :</strong> Fifamè Milca</p>
+        <p><strong>Âge :</strong> 18 ans</p>
+        <p><strong>Profession :</strong> Étudiante en Analyse Informatique et Programmation</p>
+        <p><strong>Contact :</strong> +229 01 44 87 27 14</p>
+
+        <div class="photo">
+            <img src="photo.milca.jpg.jpg" alt="Photo de Milca">
+        </div>
+    </div>
+
+    <div class="bloc">
+        <h2>II - Mes Diplômes</h2>
+
+        <ol>
+            <li>CEP</li>
+            <li>BEPC</li>
+            <li>BAC</li>
+        </ol>
+    </div>
+
+    <div class="bloc">
+        <h2>III - Mes Loisirs</h2>
+
+        <ol>
+            <li>Recherche</li>
+            <li>Musique</li>
+            <li>Jeux vidéo</li>
+            <li>Programmation</li>
+            <li>Lecture</li>
+        </ol>
+    </div>
+
+    <div class="bloc">
+        <h2 id="description">Description</h2>
+
+        <p>
+            Je m'appelle SENOUVO Milca. Je suis étudiante en Analyse Informatique et
+            Programmation à l'ENEAM. Je suis passionnée par la découverte,
+            la programmation et l'apprentissage.
+        </p>
+
+        <br>
+
+        <p>
+            L'informatique est pour moi une véritable passion. J'apprends chaque jour
+            de nouvelles technologies comme HTML, CSS et Python. J'aime également la
+            lecture, la musique et le sport.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <h3>Merci d'avoir parcouru mon site 😊</h3>
+</footer>
+
+</body>
+</html>

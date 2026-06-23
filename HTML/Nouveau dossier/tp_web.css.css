@@ -1,0 +1,20 @@
+entete{
+    display: flex;
+    justify-content: space-between;
+}
+photo{
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+     background: 50%;
+     border: 5px solid aqua;
+     box-shadow: 0px 0px 10px;
+rgba(0,0,0,0,3);
+}
+a{
+    color: aqua;
+    text-decoration: none;
+}
+a{
+    color: aqua;
+}

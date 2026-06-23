@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#e3f2fd,#f5faff);
+            margin: 0;
+            padding: 20px;
+        }
+
+        form{
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color: #1565c0;
+            border-left: 5px solid #2196f3;
+            padding-left: 10px;
+            margin-top: 25px;
+        }
+
+        p{
+            line-height: 1.8;
+        }
+
+        label{
+            font-weight: bold;
+            color: #333;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="email"],
+        textarea,
+        select{
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus,
+        textarea:focus,
+        select:focus{
+            border-color: #2196f3;
+            box-shadow: 0 0 8px rgba(33,150,243,0.3);
+        }
+
+        fieldset{
+            border: 2px solid #2196f3;
+            border-radius: 10px;
+            margin-top: 20px;
+            padding: 15px;
+        }
+
+        legend{
+            font-weight: bold;
+            color: #1565c0;
+        }
+
+        input[type="checkbox"],
+        input[type="radio"]{
+            transform: scale(1.2);
+            margin-right: 5px;
+        }
+
+        input[type="submit"],
+        input[type="reset"]{
+            background: #2196f3;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover{
+            background: #1565c0;
+            transform: scale(1.05);
+        }
+
+        .btns{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<form method="post" action="traitement.php">
+
+    <h2>Informations de connexion</h2>
+
+    <p>
+        <label for="pseudo">Pseudo :</label>
+        <input type="text" id="pseudo" name="pseudo">
+    </p>
+
+    <p>
+        <label for="pass">Mot de passe :</label>
+        <input type="password" id="pass" name="pass">
+    </p>
+
+    <h2>Votre avis</h2>
+
+    <p>
+        <label for="ameliorer">Amélioration du site :</label>
+        <textarea id="ameliorer" name="ameliorer" rows="5"></textarea>
+    </p>
+
+    <h2>Préférences alimentaires</h2>
+
+    <p>
+        <input type="checkbox" id="frites">
+        <label for="frites">Frites</label><br>
+
+        <input type="checkbox" id="steak">
+        <label for="steak">Steak</label><br>
+
+        <input type="checkbox" id="epinards" checked>
+        <label for="epinards">Épinards</label>
+    </p>
+
+    <h2>Âge</h2>
+
+    <p>
+        <input type="radio" name="age" id="a1">
+        <label for="a1">Moins de 15 ans</label><br>
+
+        <input type="radio" name="age" id="a2">
+        <label for="a2">15-25 ans</label><br>
+
+        <input type="radio" name="age" id="a3">
+        <label for="a3">25-40 ans</label><br>
+
+        <input type="radio" name="age" id="a4">
+        <label for="a4">Plus de 40 ans</label>
+    </p>
+
+    <h2>Continent</h2>
+
+    <p>
+        <input type="radio" name="continent" id="afrique" value="afrique">
+        <label for="afrique">Afrique</label><br>
+
+        <input type="radio" name="continent" id="europe" value="europe">
+        <label for="europe">Europe</label><br>
+
+        <input type="radio" name="continent" id="asie" value="asie">
+        <label for="asie">Asie</label><br>
+
+        <input type="radio" name="continent" id="amerique" value="amerique">
+        <label for="amerique">Amérique</label><br>
+
+        <input type="radio" name="continent" id="australie" value="australie">
+        <label for="australie">Australie</label>
+    </p>
+
+    <h2>Pays</h2>
+
+    <p>
+        <select>
+            <option>Benin</option>
+            <option>France</option>
+            <option>Canada</option>
+            <option>Espagne</option>
+            <option>Italie</option>
+        </select>
+    </p>
+
+    <fieldset>
+        <legend>Coordonnées</legend>
+
+        <p>
+            <label>Nom :</label>
+            <input type="text">
+        </p>
+
+        <p>
+            <label>Prénom :</label>
+            <input type="text">
+        </p>
+
+        <p>
+            <label>Email :</label>
+            <input type="email">
+        </p>
+    </fieldset>
+
+    <div class="btns">
+        <input type="submit" value="Envoyer">
+        <input type="reset" value="Réinitialiser">
+    </div>
+
+</form>
+
+</body>
+</html>
